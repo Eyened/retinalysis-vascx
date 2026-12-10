@@ -24,6 +24,9 @@ VascX was created to facilitate the extraction of retinal vascular biomarkers fr
   <img src="samples/figures/biomarkers_combined_part2.png" alt="Image 2" width="45%">
 </p> -->
 
+> [!NOTE]
+> The instructions below shows how to install and start using VascX. See our [full documentation](https://eyened.github.io/retinalysis-vascx/) for complete instructions and guides, how to interpret outputs, biomarker documentation and test-retest scores.
+
 ## Installation
 
 To install the entire fundus analysis pipeline including fundus preprocessing, model inference code and vascular biomarker extraction:
@@ -102,6 +105,9 @@ cd rtnls_vascx
 vascx run-models ./samples/fundus/original/ ./samples/fundus/segmentations
 vascx calc-biomarkers ./samples/fundus/segmentations ./samples/fundus/biomarker_report --feature-set od_centered --n-jobs 8 --naming resolved
 ```
+
+> [!NOTE]
+> See our [full documentation](https://eyened.github.io/retinalysis-vascx/) for complete instructions and guides, how to interpret outputs, biomarker documentation and test-retest scores.
 
 ## Attribution
 
